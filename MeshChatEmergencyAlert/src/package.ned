@@ -1,0 +1,3 @@
+package meshchatemergencyalert;
+
+@license(LGPL);

@@ -1,0 +1,4 @@
+#!/bin/sh
+cd `dirname $0`
+../src/meshchatemergencyalert -n .:../src $*
+# for shared lib, use: opp_run -l ../src/meshchatemergencyalert -n .:../src $*

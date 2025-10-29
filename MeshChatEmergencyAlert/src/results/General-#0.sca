@@ -1,0 +1,210 @@
+version 3
+run General-0-20251029-15:33:47-12484
+attr configname General
+attr datetime 20251029-15:33:47
+attr datetimef 20251029-153347
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network meshchatemergencyalert.MeshChatNetwork
+attr processid 12484
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network meshchatemergencyalert.MeshChatNetwork
+config sim-time-limit 40s
+
+par MeshChatNetwork.node[0].port$o[0].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[0].port$o[0].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[0].port$o[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[1].port$o[0].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[1].port$o[0].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[1].port$o[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[0].port$o[1].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[0].port$o[1].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[0].port$o[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[2].port$o[0].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[2].port$o[0].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[2].port$o[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[0].port$o[2].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[0].port$o[2].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[0].port$o[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[3].port$o[0].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[3].port$o[0].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[3].port$o[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[0].port$o[3].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[0].port$o[3].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[0].port$o[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[4].port$o[0].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[4].port$o[0].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[4].port$o[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[0].port$o[4].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[0].port$o[4].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[0].port$o[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[5].port$o[0].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[5].port$o[0].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[5].port$o[0].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[1].port$o[1].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[1].port$o[1].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[1].port$o[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[2].port$o[1].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[2].port$o[1].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[2].port$o[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[1].port$o[2].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[1].port$o[2].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[1].port$o[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[3].port$o[1].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[3].port$o[1].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[3].port$o[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[1].port$o[3].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[1].port$o[3].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[1].port$o[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[4].port$o[1].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[4].port$o[1].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[4].port$o[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[1].port$o[4].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[1].port$o[4].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[1].port$o[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[5].port$o[1].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[5].port$o[1].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[5].port$o[1].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[2].port$o[2].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[2].port$o[2].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[2].port$o[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[3].port$o[2].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[3].port$o[2].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[3].port$o[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[2].port$o[3].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[2].port$o[3].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[2].port$o[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[4].port$o[2].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[4].port$o[2].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[4].port$o[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[2].port$o[4].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[2].port$o[4].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[2].port$o[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[5].port$o[2].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[5].port$o[2].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[5].port$o[2].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[3].port$o[3].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[3].port$o[3].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[3].port$o[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[4].port$o[3].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[4].port$o[3].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[4].port$o[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[3].port$o[4].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[3].port$o[4].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[3].port$o[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[5].port$o[3].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[5].port$o[3].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[5].port$o[3].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[4].port$o[4].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[4].port$o[4].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[4].port$o[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[5].port$o[4].channel typename "\"meshchatemergencyalert.Channel\""
+par MeshChatNetwork.node[5].port$o[4].channel disabled false
+attr mutable ""
+par MeshChatNetwork.node[5].port$o[4].channel delay 0.01s
+attr mutable ""
+attr unit s
+par MeshChatNetwork.node[0] typename "\"meshchatemergencyalert.EmergencyApp\""
+par MeshChatNetwork.node[1] typename "\"meshchatemergencyalert.EmergencyApp\""
+par MeshChatNetwork.node[2] typename "\"meshchatemergencyalert.EmergencyApp\""
+par MeshChatNetwork.node[3] typename "\"meshchatemergencyalert.EmergencyApp\""
+par MeshChatNetwork.node[4] typename "\"meshchatemergencyalert.EmergencyApp\""
+par MeshChatNetwork.node[5] typename "\"meshchatemergencyalert.EmergencyApp\""
+par MeshChatNetwork typename "\"meshchatemergencyalert.MeshChatNetwork\""
+par MeshChatNetwork numNodes 6
+
